@@ -7736,7 +7736,7 @@
   /* ---------------- printable report: the charts and tables of the current settings, laid out for the browser's print window ---------------- */
   const RP_SECTIONS = [["cost", "Cost by component", 1], ["ghg", "Emissions by life-cycle stage", 1], ["vehicle", "Vehicle design, payload and annual ton-miles", 1], ["carbon", "Carbon price and GHG abatement cost", 1],
     ["sens", "Break-even, sensitivity and uncertainty analysis"], ["fleet", "Fleet investment analysis"], ["compare", "Scenario comparison and decision map"], ["lca", "Energy, water and air pollutants"]];
-  const RP_NOTICE = "Draft: not for distribution"; // while the article is unpublished
+  const RP_NOTICE = "Article under review"; // until the article is published
   const RP_W = 900; // drawing width of the charts, scaled to the page
   let RP_RUN = 0;
   // run one drawing function with some view settings changed
