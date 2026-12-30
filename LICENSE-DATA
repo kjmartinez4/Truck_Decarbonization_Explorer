@@ -1,0 +1,19 @@
+Data license
+
+The authors' data in this repository (the files under data/, except those named below) are licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0).
+
+Copyright (c) 2026 Kenneth J. Martinez, Raj L. Wagh, Styliani Avraamidou
+
+You are free to share and adapt the material for any purpose, provided that you give appropriate credit, provide a
+link to the license, and indicate if changes were made.
+License summary: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The code (index.html, css/, js/, and verify/, except the files named below) is licensed under the MIT License (LICENSE).
+
+Third-party material, NOT covered by the two licenses above (terms in THIRD_PARTY_NOTICES.md):
+- Values from the R&D GREET workbooks, Copyright 2017 UChicago Argonne, LLC, noncommercial use only:
+  data/elec_mix.json, data/lca.json, data/ghg_species.json
+- js/plotly-2.35.2.min.js: plotly.js 2.35.2, Copyright 2012-2024 Plotly, Inc., MIT License.
+- fonts/*.woff2: IBM Plex Sans, Serif and Mono, Copyright 2017 IBM Corp., SIL Open Font License 1.1 (fonts/OFL.txt).

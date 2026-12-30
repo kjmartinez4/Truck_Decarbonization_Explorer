@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Truck whose trailer holds two bar charts, cost and CO2, comparing diesel, battery and hydrogen">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a3d4a"/><stop offset="1" stop-color="#17808f"/></linearGradient></defs>
+<rect width="128" height="128" rx="27" fill="url(#g)"/>
+<circle cx="27" cy="21" r="13" fill="#f2a65a"/><path d="M27 11.5c4.200 5.200 7 8.700 7 12.200a7 7 0 0 1-14 0c0-3.500 2.800-7 7-12.200z" fill="#fff"/>
+<circle cx="63.5" cy="21" r="13" fill="#5fcf9a"/><path d="M66.500 10.500 55.500 23.200h6.800l-2.600 9 11.200-13h-7z" fill="#fff"/>
+<circle cx="100" cy="21" r="13" fill="#62b6f0"/><text x="100" y="26.500" font-size="15.500" fill="#fff" font-family="Helvetica Neue,Arial,sans-serif" font-weight="800" text-anchor="middle">H<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="7" y="41" width="43" height="55" rx="4" fill="#fff"/>
+<rect x="53" y="41" width="43" height="55" rx="4" fill="#fff"/>
+<text x="28.500" y="58" font-size="19" fill="#0a3d4a" font-family="Helvetica Neue,Arial,sans-serif" font-weight="800" text-anchor="middle">$</text>
+<text x="74.500" y="57.500" font-size="16.500" fill="#0a3d4a" font-family="Helvetica Neue,Arial,sans-serif" font-weight="800" text-anchor="middle">CO<tspan font-size="11.500" dy="3">2</tspan></text>
+<rect x="11.8" y="67.0" width="9.2" height="19" rx="1.6" fill="#f2a65a"/><rect x="23.4" y="70.0" width="9.2" height="16" rx="1.6" fill="#5fcf9a"/><rect x="35.0" y="61.0" width="9.2" height="25" rx="1.6" fill="#62b6f0"/><rect x="57.8" y="61.0" width="9.2" height="25" rx="1.6" fill="#f2a65a"/><rect x="69.4" y="76.0" width="9.2" height="10" rx="1.6" fill="#5fcf9a"/><rect x="81.0" y="72.0" width="9.2" height="14" rx="1.6" fill="#62b6f0"/>
+
+<path d="M99 58a3 3 0 0 1 3-3h7.500a5 5 0 0 1 4.200 2.300l7 11a5 5 0 0 1 .8 2.700V94a3 3 0 0 1-3 3H99z" fill="#fff"/>
+<path d="M104 61h5.200l5.800 9.500H104z" fill="#17808f"/>
+<rect x="7" y="89" width="114.500" height="12" rx="3" fill="#fff"/>
+<path d="M10 86.8h37M56 86.8h37" stroke="#0a3d4a" stroke-width="1.8"/><path d="M50 41h3v55h-3z" fill="#0f5867"/><g fill="#fff" stroke="#0c4a58" stroke-width="4.500"><circle cx="23" cy="105" r="11"/><circle cx="48" cy="105" r="11"/><circle cx="105" cy="105" r="11"/></g>
+</svg>
